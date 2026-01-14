@@ -1,7 +1,6 @@
 # Console-based Expense Tracker
 
-Console-based Expense Tracker is a Java-based console application that helps users manage their expenses. This project
-provides a simple and text-based interface for recording, tracking, and analyzing expenses.
+A console-based Java application designed to help users manage and track their expenses through an easy-to-use, text-driven interface.
 
 ## Table of Contents
 
@@ -10,8 +9,6 @@ provides a simple and text-based interface for recording, tracking, and analyzin
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
-- [Acknowledgements](#acknowledgements)
-- [License](#license)
 - [Conclusion](#conclusion)
 
 ## Features
@@ -38,7 +35,7 @@ provides a simple and text-based interface for recording, tracking, and analyzin
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/AronnoDIU/Console-based_Expense_Tracker.git
+   git clone https://github.comm /madhu /Console-based_Expense_Tracker.git
    ```
 
 ## Usage
@@ -75,16 +72,6 @@ Choose option 8 from the menu to save expenses and exit the application.
 
 Contributions are welcome! If you encounter issues or have suggestions for improvements,
 please open an issue or submit a pull request.
-
-## Acknowledgements
-
-This project was created by [Yeasir Arafat Aronno](https://github.com/AronnoDIU).
-
-Inspired by the need for a simple console-based expense tracker. Built with Java and a passion for coding.
-
-## License
-
-This project is licensed under the MIT License.
 
 ## Conclusion
 
